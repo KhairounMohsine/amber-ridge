@@ -3,3 +3,4 @@
 - 2023-05-31: clean up unused imports
 - 2023-06-06: update contract compiler
 - 2023-06-06: add initial project scaffold
+- 2023-06-06: add metadata generation script
