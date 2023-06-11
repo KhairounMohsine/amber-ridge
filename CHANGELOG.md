@@ -5,3 +5,4 @@
 - 2023-06-06: add initial project scaffold
 - 2023-06-06: add metadata generation script
 - 2023-06-11: update contract compiler
+- 2023-06-11: add security notes
