@@ -10,3 +10,4 @@
 - 2023-06-13: update license headers
 - 2023-06-22: tweak gas limits in config
 - 2023-06-22: clean up unused imports
+- 2023-06-22: bump dependency versions
