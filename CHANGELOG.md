@@ -11,3 +11,4 @@
 - 2023-06-22: tweak gas limits in config
 - 2023-06-22: clean up unused imports
 - 2023-06-22: bump dependency versions
+- 2023-06-24: add .env.example
